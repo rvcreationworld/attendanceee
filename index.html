@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Checker</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+        }
+        input {
+            padding: 10px;
+            font-size: 18px;
+            width: 200px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        h2 {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Attendance Checker</h1>
+    <input type="number" id="att" placeholder="Enter attendance %">
+    <br><br>
+    <button onclick="checkAttendance()">Check</button>
+
+    <h2 id="result"></h2>
+
+<script>
+function checkAttendance() {
+    let attendance = document.getElementById("att").value;
+    
+    if (attendance === "") {
+        document.getElementById("result").innerHTML = "Please enter a value!";
+        return;
+    }
+
+    if (attendance < 75) {
+        document.getElementById("result").innerHTML = "tumchya jivnach vatol zalay";
+    } else {
+        document.getElementById("result").innerHTML = "tumchya jivnach vatol ny zalay.";
+    }
+}
+</script>
+
+</body>
+</html>
